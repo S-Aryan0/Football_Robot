@@ -23,5 +23,9 @@ jobs:
               source-url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
           libraries: |
             - source-url: https://github.com/STEMpedia/DabbleESP32.git
+          # The Dabble library has warnings that the ESP32 tools would treat as errors.
+          cli-compile-flags: |
+            - --warnings
+            - none
           sketch-paths: |
             - football_robot
